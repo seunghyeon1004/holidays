@@ -151,6 +151,7 @@ class TestNigeria(CommonCountryTests, TestCase):
             "2023-09-27",
             "2024-09-16",
             "2025-09-05",
+            "2026-08-25",
         )
         self.assertIslamicNoEstimatedHolidayName(name, self.full_range)
         obs_dts = (
@@ -198,6 +199,7 @@ class TestNigeria(CommonCountryTests, TestCase):
             "2023-06-28",
             "2024-06-16",
             "2025-06-06",
+            "2026-05-27",
         )
         self.assertIslamicNoEstimatedHolidayName(name, self.full_range)
         self.assertIslamicNoEstimatedHolidayName(name_holiday, self.full_range)

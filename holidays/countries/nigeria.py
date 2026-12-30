@@ -41,6 +41,8 @@ class Nigeria(
         * <https://web.archive.org/web/20250829085227/https://www.nairaland.com/4548139/may-29-remains-inauguration-day>
         * <https://web.archive.org/web/20250829030023/https://www.timeanddate.com/holidays/nigeria/2025?hol=9>
         * [2026 Eid al-Fitr](https://web.archive.org/web/20260324033902/https://nigeriahcottawa.ca/public-holidays/)
+        * [2026 Eid al-Adha](https://fmino.gov.ng/federal-government-declares-wednesday-27th-may-and-thursday-28th-may-2026-as-public-holidays-to-mark-eid-ul-adha-celebration/)
+        * [2026 Mawlid](https://fmino.gov.ng/fg-declares-tuesday-public-holiday-as-nation-marks-eid-ul-mawlid/)
 
     In-lieu holidays have been in effect since at least 2010:
         * <http://archive.today/2025.08.30-142719/https://www.vanguardngr.com/2010/05/fg-declares-may-31-public-holiday-for-democracy/>
@@ -151,7 +153,7 @@ class NGA(Nigeria):
 
 class NigeriaIslamicHolidays(_CustomIslamicHolidays):
     # https://web.archive.org/web/20250829051803/https://www.timeanddate.com/holidays/nigeria/id-el-kabir
-    EID_AL_ADHA_DATES_CONFIRMED_YEARS = (1979, 2025)
+    EID_AL_ADHA_DATES_CONFIRMED_YEARS = (1979, 2026)
     EID_AL_ADHA_DATES = {
         1982: (SEP, 29),
         1987: (AUG, 6),
@@ -172,6 +174,7 @@ class NigeriaIslamicHolidays(_CustomIslamicHolidays):
         2023: (JUN, 28),
         2024: (JUN, 16),
         2025: (JUN, 6),
+        2026: (MAY, 27),
     }
 
     # https://web.archive.org/web/20250829052410/https://www.timeanddate.com/holidays/nigeria/id-el-fitr
@@ -207,7 +210,7 @@ class NigeriaIslamicHolidays(_CustomIslamicHolidays):
 
     # https://web.archive.org/web/20250829053435/https://www.timeanddate.com/holidays/nigeria/id-el-maulud
     # https://web.archive.org/web/20250829054319/https://pmnewsnigeria.com/2012/02/03/fg-declares-6-feb-public-holiday/
-    MAWLID_DATES_CONFIRMED_YEARS = (1979, 2025)
+    MAWLID_DATES_CONFIRMED_YEARS = (1979, 2026)
     MAWLID_DATES = {
         1980: (JAN, 30),
         1981: (JAN, 18),
@@ -232,6 +235,7 @@ class NigeriaIslamicHolidays(_CustomIslamicHolidays):
         2020: (OCT, 29),
         2022: (OCT, 8),
         2023: (SEP, 27),
+        2026: (AUG, 25),
     }
 
 
